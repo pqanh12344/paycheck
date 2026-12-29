@@ -73,7 +73,8 @@ p { margin: 0 0 1em; }
 .nav a.link:hover, .nav a.link[aria-current="page"] { color: var(--ink); background: var(--bg-2); }
 @media (max-width: 640px) {
   .nav { height: auto; padding: 10px 0; flex-direction: column; gap: 6px; }
-  .nav a.link { padding: 6px 10px; font-size: .9rem; }
+  .nav ul { gap: 2px; justify-content: center; }
+  .nav a.link { padding: 6px 8px; font-size: .86rem; }
 }
 
 /* ---------------- buttons ---------------- */

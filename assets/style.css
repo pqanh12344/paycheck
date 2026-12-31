@@ -164,6 +164,11 @@ section.alt { background: var(--bg-2); }
 @media (max-width: 900px) { .journey { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 520px) { .journey { grid-template-columns: repeat(2, 1fr); } }
 
+/* pictures from the game */
+.screens { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x proximity; padding: 4px 4px 16px; margin: 0 -4px; }
+.screens img { flex: 0 0 auto; width: 236px; height: auto; border-radius: 18px; box-shadow: var(--shadow); scroll-snap-align: start; }
+@media (max-width: 520px) { .screens img { width: 200px; } }
+
 /* characters */
 .cast { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .cast figure { margin: 0; text-align: center; background: linear-gradient(180deg, var(--teal-soft), var(--card)); border: 1px solid var(--line); border-radius: 18px; padding: 16px 10px 12px; }
